@@ -88,6 +88,9 @@ export default function Home() {
           <DraggableIcon>
             <DesktopIcon label="URL Shortner" onClick={() => { window.open("https://urlshortnerfrontend-steel.vercel.app/", "_blank") }} />
           </DraggableIcon>
+          <DraggableIcon>
+            <DesktopIcon label="CurrentAffair-Agent" onClick={() => { window.open("https://dinkedas.vercel.app/", "_blank") }} />
+          </DraggableIcon>
         </div>
 
         <div className={styles.windowArea} style={{ position: 'relative' }}>
