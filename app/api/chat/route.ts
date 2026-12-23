@@ -111,7 +111,7 @@ export async function POST(req: Request) {
 
     const chatCompletion = await client.chat.completions.create({
       messages: messages,
-      model: 'groq/compound',
+      model: 'openai/gpt-oss-20b',
       stream: true,
     });
 
